@@ -1,1 +1,1 @@
-Welcome to the reitaku wiki!
+''' Welcome to the reitaku wiki!
